@@ -89,6 +89,8 @@ source .venv/bin/activate
 
 ```bash
 pip install -r requirements.txt
+
+python -m pip install -e .
 ```
 
 ---
