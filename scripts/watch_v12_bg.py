@@ -38,16 +38,8 @@ BG_REFRESH_FRAMES_DEFAULT = int(os.environ.get("LEMANS_BG_REFRESH_FRAMES", "30")
 
 def load_best_model():
     candidates = [
-        "models/ppo_lemans_v10_6_open_curve_best.zip",
-        "models/ppo_lemans_v10_6_open_curve_latest.zip",
-        "models/ppo_lemans_v10_3_wall_shield_best.zip",
-        "models/ppo_lemans_v10_2_wall_soft_latest.zip",
-        "models/ppo_lemans_v10_2_stable_10_8M.zip",
-        "models/ppo_lemans_v9_2_8M_best.zip",
-        "models/ppo_lemans_v9_2_8M_latest.zip",
-        "models/ppo_lemans_v9_first_good_1120m.zip",
-        "models/ppo_lemans_v8_survival_drag_best.zip",
-        "models/ppo_lemans_v8_survival_drag_latest.zip",
+        "models/ppo_lemans_v10_2_wall_soft_best.zip",
+  
     ]
     for path in candidates:
         if os.path.exists(path):
