@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lemans-rl"
+version = "0.1.2"
+description = "Le Mans inspired Gymnasium RL racing environment with clean V3 track"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lemans_rl*"]
